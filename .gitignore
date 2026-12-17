@@ -1,4 +1,7 @@
 # --- Large / third-party datasets (see README "Data") ---
+01-boat-market-segmentation/data/*.xlsx
+06-ad-click-conversion-prediction/data/*.csv
+06-ad-click-conversion-prediction/data/*.xlsx
 02-market-basket-analysis/data/*.csv
 02-market-basket-analysis/data/*.xlsx
 05-brand-review-text-mining/data/Amazon_Reviews_dataset_Kaggle.csv
